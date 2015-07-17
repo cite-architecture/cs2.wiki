@@ -17,3 +17,5 @@ Any CITE Image URN parameter, even one with a subreference, returns anything map
 Any CITE Object URN parameter will return anything mapped to that object, as well as the object's properties.
 
 Any URN to a CITE Collection (as opposed to an object) will return anything mapped to the *collection*, as well as the URNs for every object in the collection (and their sequence data, if an ordered collection).
+
+A CITE Range URN (pointing to a range of objects in an ordered collection) will return all data mapped to each object-URN in that range. A range URN on an unordered collection is an error.
