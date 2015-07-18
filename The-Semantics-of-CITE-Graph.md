@@ -10,6 +10,8 @@ If the parameter is a CTS Range URN, Graph returns all data, as above, for every
 
 If the parameter is a CTS citation to a containing element, e.g. `urn:cts:greekLit:tlg0012.tlg001.msA:1`, Graph returns anything indexed to that exact URN, as well as the URNs to all the leaf-nodes. In addition, it returns the sequence-values for each leaf-node URN (because that, with the URN itself, contains a complete OHCO2 model).
 
+When Graph gets a CTS-URN with a subreference, it will drop the subreference before finding adjacent data. **But** it will (in every case) find any triple for which the subject matches the citation-level part of the URN.
+
 ## CITE URNs
 
 Any CITE Image URN parameter, even one with a subreference, returns anything mapped to the image.
