@@ -17,9 +17,9 @@ This is where you set some important parameters for running the services. The im
   </context-param>
 ~~~
 
-## `[subproject]/src/main/webapp/cite-ui/
+## `[sparqlcc|sparqlimg]/src/main/webapp/cite-ui/` and `sparqlcts/src/main/webapp/cts-ui`
 
-The XSLT and CSS stylesheets that determine the human-readable appearance of web-results for each service live here. (For CTS it is `…/cts-ui`.) 
+The XSLT and CSS stylesheets that determine the human-readable appearance of web-results for each service live here.
 
 For SparqlCC and SparqlImg, the file `…/cite-ui/xslt/cite_variables.xslt` has some variable values you might need to edit:
 
