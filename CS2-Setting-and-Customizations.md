@@ -25,6 +25,6 @@ For SparqlCC and SparqlImg, the file `…/cite-ui/xslt/cite_variables.xslt` has 
 
 The CITE Collection Service and CITE Image Extension Service, at least in their human-readable online presence, link back and forth, so each service needs to know about the others.
 
-## `[subproject]/src/main/webapp/home
+## `[subproject]/src/main/webapp/home`
 
 For each service, the `home` file is the default landing page, with query forms for easy access to various CITE/CTS requests. These are pre-loaded with default URNs. It is likely that the default URNs will not match the data in your service, so you might want to edit those default URNs.
