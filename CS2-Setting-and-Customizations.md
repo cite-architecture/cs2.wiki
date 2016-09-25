@@ -6,7 +6,7 @@ To deploy the components of CS2, there are some settings and variables, scattere
 
 For each project: sparqlcts, sparqlcc, and sparqlimg, there is a `build.gradle` file. These should *not* have to be touched when building a `.war` for deployment under Tomcat (*vel sim.*).
 
-## `[project]/src/main/webapp/WEB-INF/web.xml`
+## `[subproject]/src/main/webapp/WEB-INF/web.xml`
 
 This is where you set some important parameters for running the services. The important ones are at the top, in `<context-param>` elements, which are direct children of `<web-app>`. The most important of these is the address of the Sparql endpoint hosting data for that service. *E.g.*:
 
@@ -17,7 +17,7 @@ This is where you set some important parameters for running the services. The im
   </context-param>
 ~~~
 
-## `[project]/src/main/webapp/cite-ui/
+## `[subproject]/src/main/webapp/cite-ui/
 
 The XSLT and CSS stylesheets that determine the human-readable appearance of web-results for each service live here. (For CTS it is `…/cts-ui`.) 
 
@@ -25,6 +25,6 @@ For SparqlCC and SparqlImg, the file `…/cite-ui/xslt/cite_variables.xslt` has 
 
 The CITE Collection Service and CITE Image Extension Service, at least in their human-readable online presence, link back and forth, so each service needs to know about the others.
 
-## `[project]/src/main/webapp/home
+## `[subproject]/src/main/webapp/home
 
 For each service, the `home` file is the default landing page, with query forms for easy access to various CITE/CTS requests. These are pre-loaded with default URNs. It is likely that the default URNs will not match the data in your service, so you might want to edit those default URNs.
