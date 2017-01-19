@@ -7,7 +7,7 @@ Notes on efforts to build and test CiteServlet2 on a clean machine.
 - MacBook Air.
 - OS X 10.11.6
 - Java 1.8.0_101
-- Apache Tomcat/7.0.70. (Built from Homebrew.) 
+- Apache Tomcat/7.0.70. (Built from Homebrew.) (replicating this, ran `brew install tomcat`)
 - Gradle 3.1
 - Groovy 2.4.7
 - Apache Jena Fuseki 2.4.0
